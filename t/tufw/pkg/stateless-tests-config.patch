@@ -1,0 +1,35 @@
+--- a/internal/core/service/tufw_test.go	2026-11-28 21:14:55.488382040 +0000
++++ b/internal/core/service/tufw_test.go	2026-11-28 21:15:51.030996742 +0000
+@@ -48,9 +48,9 @@
+
+ func defaultFiles() map[string]string {
+ 	return map[string]string{
+-		"/etc/ufw/user.rules":  fixtureUserRules,
+-		"/etc/ufw/user6.rules": fixtureUserRules6,
+-		"/etc/default/ufw":     "IPV6=yes\n",
++		"/usr/share/defaults/ufw/user.rules":  fixtureUserRules,
++		"/usr/share/defaults/ufw/user6.rules": fixtureUserRules6,
++		"/usr/share/defaults/default/ufw":     "IPV6=yes\n",
+ 	}
+ }
+
+@@ -107,8 +107,8 @@
+
+ func TestLoadRules_IPv6DisabledAndLegacyPath(t *testing.T) {
+ 	mockFiles(t, map[string]string{
+-		"/lib/ufw/user.rules": fixtureUserRules,
+-		"/etc/default/ufw":    "IPV6=no\n",
++		"/usr/lib/ufw/user.rules": fixtureUserRules,
++		"/usr/share/defaults/default/ufw":    "IPV6=no\n",
+ 	})
+ 	if rules := loadedRules(t); len(rules) != 4 {
+ 		t.Errorf("got %d rules, want 4", len(rules))
+@@ -392,7 +392,7 @@
+ 	selected := loadedRules(t)[0]
+
+ 	// Someone changes rule 1 behind our back
+-	files["/etc/ufw/user.rules"] = strings.Replace(fixtureUserRules, "allow tcp 22 192.168.0.1", "allow tcp 23 192.168.0.1", 1)
++	files["/usr/share/defaults/ufw/user.rules"] = strings.Replace(fixtureUserRules, "allow tcp 22 192.168.0.1", "allow tcp 23 192.168.0.1", 1)
+ 	commands := mockShell(t, 5, "")
+
+ 	if err := New().Delete(selected); err == nil {

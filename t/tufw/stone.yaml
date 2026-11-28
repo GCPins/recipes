@@ -1,0 +1,25 @@
+# SPDX-FileCopyrightText: 2026 aerynOS Developers
+# SPDX-License-Identifier: MPL-2.0
+
+name        : tufw
+version     : "0.3.0-alpha"
+release     : 1
+homepage    : https://github.com/peltho/tufw
+upstreams   :
+    - https://github.com/peltho/tufw/archive/refs/tags/v0.3.0-alpha.tar.gz : 1124631cce3eb541aad3ebefeae0fe2c0e178634b2d2f94a32be7870502bd086
+summary     : Terminal UI for ufw
+description : |
+    TUI for ufw that allows you to add, edit or remove rules in 
+    a fancy way which is ideal when you're not familiar with the command.
+license     : MIT
+networking  : true
+setup       : |
+    %patch %(pkgdir)/stateless-config.patch
+    %patch %(pkgdir)/stateless-tests-config.patch
+    %go_mod
+build       : |
+    go build -v -o tufw ./cmd/tufw
+install     : |
+    %install_bin tufw
+check       : |
+    go test ./...

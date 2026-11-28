@@ -1,0 +1,8 @@
+# SPDX-FileCopyrightText: 2026 aerynOS Developers
+# SPDX-License-Identifier: MPL-2.0
+
+releases:
+  id: 308700
+  rss: https://github.com/peltho/tufw/releases.atom
+security:
+  cpe: ~

@@ -1,0 +1,16 @@
+--- a/internal/core/service/tufw.go	2026-11-28 21:09:02.773432362 +0000
++++ b/internal/core/service/tufw.go	2026-11-28 21:09:53.359324617 +0000
+@@ -24,10 +24,10 @@
+
+ 	// ufw >= 0.34 keeps user rules in /etc/ufw, older releases in /lib/ufw.
+ 	rulesFileLocations = [][2]string{
+-		{"/etc/ufw/user.rules", "/etc/ufw/user6.rules"},
+-		{"/lib/ufw/user.rules", "/lib/ufw/user6.rules"},
++		{"/usr/share/defaults/ufw/user.rules", "/usr/share/defaults/ufw/user6.rules"},
++		{"/usr/lib/ufw/user.rules", "/usr/lib/ufw/user6.rules"},
+ 	}
+-	ufwDefaultsFile = "/etc/default/ufw"
++	ufwDefaultsFile = "/usr/share/defaults/default/ufw"
+ )
+
+ // Actions the rule form offers, as "<ACTION> <DIRECTION>".
