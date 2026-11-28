@@ -1,0 +1,30 @@
+# SPDX-FileCopyrightText: 2026 aerynOS Developers
+# SPDX-License-Identifier: MPL-2.0
+
+name        : ufw
+version     : "0.36.2"
+release     : 1
+homepage    : https://git.launchpad.net/ufw
+upstreams   :
+    - https://launchpad.net/ufw/0.36/0.36.2/+download/ufw-0.36.2.tar.gz : 2a57a99eecef6b44db3537ed2520b30bae3759f8465456e22e404cd643838bf5
+summary     : Uncomplicated Firewall
+description : |
+    CLI frontend tool for configuring netfilter firewalls on Linux
+license     : GPL-3.0-only
+builddeps   :
+    - binary(gettext)
+    - binary(make)
+    - pkgconfig(python3)
+    - python(setuptools)
+    - sysbinary(iptables)
+rundeps     :
+    - iptables
+setup       : |
+    %patch %(pkgdir)/stateless-config.patch
+install     : |
+    python3 ./setup.py install \
+        --root=%(installroot) \
+        --prefix=%(prefix)
+
+    %install_bin %(installroot)/usr/sbin/ufw
+    rm %(installroot)/usr/sbin -rf
