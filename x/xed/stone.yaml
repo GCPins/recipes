@@ -1,0 +1,41 @@
+# SPDX-FileCopyrightText: 2026 aerynOS Developers
+# SPDX-License-Identifier: MPL-2.0
+
+name        : xed
+version     : "3.9.3"
+release     : 1
+homepage    : https://github.com/linuxmint/xed
+upstreams   :
+    - https://github.com/linuxmint/xed/archive/refs/tags/3.9.3.tar.gz : 12db31fbb0bd97db88bbe84e715bda02df9bafee5f035b14059ffa0489889cb6
+summary     : X-Apps Text Editor 
+description : |
+    Small and lightweight text editor that supports most standard editing features, 
+    plus several not found in your average text editor (plugins being the most notable of these).
+license     : 
+    - GPL-2.0-or-later
+    - GPL-2.0-only
+builddeps   :
+    - binary(gettext)
+    - binary(intltool-merge)
+    - binary(itstool)
+    - pkgconfig(cairo)
+    - pkgconfig(gio-2.0)
+    - pkgconfig(glib-2.0)
+    - pkgconfig(gmodule-2.0)
+    - pkgconfig(gobject-introspection-1.0)
+    - pkgconfig(gspell-1)
+    - pkgconfig(gthread-2.0)
+    - pkgconfig(gtk+-3.0)
+    - pkgconfig(gtksourceview-4)
+    - pkgconfig(libxml-2.0)
+    - pkgconfig(pango)
+    - pkgconfig(libpeas-1.0)
+    - pkgconfig(pygobject-3.0)
+    - pkgconfig(x11)
+    - pkgconfig(xapp)
+setup       : |
+    %meson
+build       : |
+    %ninja
+install     : |
+    %ninja_install
