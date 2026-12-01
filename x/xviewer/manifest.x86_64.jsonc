@@ -6,9 +6,7 @@
 			"build-depends": [
 				"binary(gettext)",
 				"binary(itstool)",
-				"docbook",
 				"docbook-xsl",
-				"docbook5-xml",
 				"pkgconfig(cinnamon-desktop)",
 				"pkgconfig(exempi-2.0)",
 				"pkgconfig(gdk-pixbuf-2.0)",
@@ -1548,9 +1546,7 @@
 			"build-depends": [
 				"binary(gettext)",
 				"binary(itstool)",
-				"docbook",
 				"docbook-xsl",
-				"docbook5-xml",
 				"pkgconfig(cinnamon-desktop)",
 				"pkgconfig(exempi-2.0)",
 				"pkgconfig(gdk-pixbuf-2.0)",
@@ -1622,9 +1618,7 @@
 			"build-depends": [
 				"binary(gettext)",
 				"binary(itstool)",
-				"docbook",
 				"docbook-xsl",
-				"docbook5-xml",
 				"pkgconfig(cinnamon-desktop)",
 				"pkgconfig(exempi-2.0)",
 				"pkgconfig(gdk-pixbuf-2.0)",
