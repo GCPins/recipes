@@ -1,0 +1,35 @@
+# SPDX-FileCopyrightText: 2026 aerynOS Developers
+# SPDX-License-Identifier: MPL-2.0
+
+name        : libgxps
+version     : "0.3.2"
+release     : 1
+homepage    : https://gitlab.gnome.org/GNOME/libgxps/-/archive/0.3.2
+upstreams   :
+    - https://gitlab.gnome.org/GNOME/libgxps/-/archive/0.3.2/libgxps-0.3.2.tar.gz?ref_type=tags : 238acd92537813e484819f124669c208fc5ed45b0f196a4d8c9f720ccce4d1ae
+summary     : GObject based library for handling and rendering XPS documents.
+description : |
+    libgxps is a GObject based library for handling and rendering XPS documents.
+license     : LGPL-2.1-or-later
+builddeps   :
+    - binary(g-ir-scanner)
+    - pkgconfig(cairo)
+    - pkgconfig(cairo-pdf)
+    - pkgconfig(cairo-ps)
+    - pkgconfig(cairo-svg)
+    - pkgconfig(freetype2)
+    - pkgconfig(gio-2.0)
+    - pkgconfig(glib-2.0)
+    - pkgconfig(gobject-2.0)
+    - pkgconfig(gtk+-3.0)
+    - pkgconfig(lcms2)
+    - pkgconfig(libarchive)
+    - pkgconfig(libjpeg)
+    - pkgconfig(libpng)
+    - pkgconfig(libtiff-4)
+setup       : |
+    %meson
+build       : |
+    %meson_build
+install     : |
+    %meson_install

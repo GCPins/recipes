@@ -1,0 +1,106 @@
+/** Human readable report. This is not consumed by boulder */
+{
+	"manifest-version": "0.2",
+	"packages": {
+		"libgxps": {
+			"build-depends": [
+				"binary(g-ir-scanner)",
+				"pkgconfig(cairo)",
+				"pkgconfig(cairo-pdf)",
+				"pkgconfig(cairo-ps)",
+				"pkgconfig(cairo-svg)",
+				"pkgconfig(freetype2)",
+				"pkgconfig(gio-2.0)",
+				"pkgconfig(glib-2.0)",
+				"pkgconfig(gobject-2.0)",
+				"pkgconfig(gtk+-3.0)",
+				"pkgconfig(lcms2)",
+				"pkgconfig(libarchive)",
+				"pkgconfig(libjpeg)",
+				"pkgconfig(libpng)",
+				"pkgconfig(libtiff-4)"
+			],
+			"depends": [
+				"interpreter(/usr/lib/ld-linux-x86-64.so.2(x86_64))",
+				"soname(libarchive.so.13(x86_64))",
+				"soname(libc.so.6(x86_64))",
+				"soname(libcairo.so.2(x86_64))",
+				"soname(libfreetype.so.6(x86_64))",
+				"soname(libgio-2.0.so.0(x86_64))",
+				"soname(libglib-2.0.so.0(x86_64))",
+				"soname(libgobject-2.0.so.0(x86_64))",
+				"soname(libjpeg.so.8(x86_64))",
+				"soname(liblcms2.so.2(x86_64))",
+				"soname(libm.so.6(x86_64))",
+				"soname(libpng16.so.16(x86_64))",
+				"soname(libtiff.so.6(x86_64))"
+			],
+			"files": [
+				"/usr/bin/xpstojpeg",
+				"/usr/bin/xpstopdf",
+				"/usr/bin/xpstopng",
+				"/usr/bin/xpstops",
+				"/usr/bin/xpstosvg",
+				"/usr/lib/girepository-1.0/GXPS-0.1.typelib",
+				"/usr/lib/libgxps.so.2",
+				"/usr/lib/libgxps.so.2.2.4"
+			],
+			"name": "libgxps",
+			"provides": [
+				"binary(xpstojpeg)",
+				"binary(xpstopdf)",
+				"binary(xpstopng)",
+				"binary(xpstops)",
+				"binary(xpstosvg)",
+				"soname(libgxps.so.2(x86_64))"
+			]
+		},
+		"libgxps-devel": {
+			"build-depends": [
+				"binary(g-ir-scanner)",
+				"pkgconfig(cairo)",
+				"pkgconfig(cairo-pdf)",
+				"pkgconfig(cairo-ps)",
+				"pkgconfig(cairo-svg)",
+				"pkgconfig(freetype2)",
+				"pkgconfig(gio-2.0)",
+				"pkgconfig(glib-2.0)",
+				"pkgconfig(gobject-2.0)",
+				"pkgconfig(gtk+-3.0)",
+				"pkgconfig(lcms2)",
+				"pkgconfig(libarchive)",
+				"pkgconfig(libjpeg)",
+				"pkgconfig(libpng)",
+				"pkgconfig(libtiff-4)"
+			],
+			"depends": [
+				"libgxps",
+				"pkgconfig(cairo)",
+				"pkgconfig(gio-2.0)",
+				"pkgconfig(gobject-2.0)",
+				"pkgconfig(libarchive)"
+			],
+			"files": [
+				"/usr/include/libgxps/gxps-core-properties.h",
+				"/usr/include/libgxps/gxps-document-structure.h",
+				"/usr/include/libgxps/gxps-document.h",
+				"/usr/include/libgxps/gxps-error.h",
+				"/usr/include/libgxps/gxps-file.h",
+				"/usr/include/libgxps/gxps-links.h",
+				"/usr/include/libgxps/gxps-page.h",
+				"/usr/include/libgxps/gxps-version.h",
+				"/usr/include/libgxps/gxps.h",
+				"/usr/lib/libgxps.so",
+				"/usr/lib/pkgconfig/libgxps.pc",
+				"/usr/share/gir-1.0/GXPS-0.1.gir"
+			],
+			"name": "libgxps-devel",
+			"provides": [
+				"pkgconfig(libgxps)"
+			]
+		}
+	},
+	"source-name": "libgxps",
+	"source-release": "1",
+	"source-version": "0.3.2"
+}

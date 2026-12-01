@@ -1,0 +1,40 @@
+# SPDX-FileCopyrightText: 2026 aerynOS Developers
+# SPDX-License-Identifier: MPL-2.0
+
+name        : xreader
+version     : "4.6.12"
+release     : 1
+homepage    : https://github.com/linuxmint/xreader
+upstreams   :
+    - https://github.com/linuxmint/xreader/archive/refs/tags/4.6.12.tar.gz : 37c52ecf351a544544bcee8c5dab0667c5c79e21cf664ccc8026158c20e222c1
+summary     : A generic Document Reader
+description : |
+    Xreader is a document viewer capable of displaying multiple and 
+    single page document formats like PDF and Postscript. 
+license     : GPL-2.0-only
+builddeps   :
+    - binary(intltool-merge)
+    - pkgconfig(cairo)
+    - pkgconfig(ddjvuapi)
+    - pkgconfig(gail-3.0)
+    - pkgconfig(gio-2.0)
+    - pkgconfig(glib-2.0)
+    - pkgconfig(gmodule-2.0)
+    - pkgconfig(gtk+-unix-print-3.0)
+    - pkgconfig(ice)
+    - pkgconfig(libarchive)
+    - pkgconfig(libgxps)
+    - pkgconfig(libsecret-1)
+    - pkgconfig(libspectre)
+    - pkgconfig(libtiff-4)
+    - pkgconfig(libxml-2.0)
+    - pkgconfig(poppler-glib)
+    - pkgconfig(sm)
+    - pkgconfig(xapp)
+    - pkgconfig(zlib)
+setup       : |
+    %meson
+build       : |
+    %meson_build
+install     : |
+    %meson_install

@@ -1,0 +1,10 @@
+# SPDX-FileCopyrightText: 2026 aerynOS Developers
+# SPDX-License-Identifier: MPL-2.0
+
+releases:
+  id: 15149
+  rss: https://github.com/linuxmint/xreader/releases.atom
+security:
+  cpe:
+  - vendor: linux_mint
+    product: xreader
