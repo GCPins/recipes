@@ -1,0 +1,36 @@
+# SPDX-FileCopyrightText: 2026 aerynOS Developers
+# SPDX-License-Identifier: MPL-2.0
+
+name        : libpeas-1
+version     : "1.38.1"
+release     : 1
+homepage    : https://gitlab.gnome.org/GNOME/libpeas/-/archive/libpeas-1.38.1
+upstreams   :
+    - https://gitlab.gnome.org/GNOME/libpeas/-/archive/libpeas-1.38.1/libpeas-libpeas-1.38.1.tar.gz?ref_type=tags : ae68014607b3634763271399a7dfe2d315af73bf4432c7e959547ecc1001132a
+summary     : gobject-based plugins engine
+description : |
+    gobject-based plugins engine targetted at giving every application the 
+    chance to assume its own extensibility. It provides an extensive set of 
+    features that aid with applications in providing an extension framework.
+license     : LGPL-2.1-or-later
+builddeps   :
+    - binary(xmllint)
+    - pkgconfig(lua)
+    - pkgconfig(luajit)
+    - pkgconfig(gi-docgen)
+    - pkgconfig(gio-2.0)
+    - pkgconfig(girepository-2.0)
+    - pkgconfig(gobject-introspection-1.0)
+    - pkgconfig(glib-2.0)
+    - pkgconfig(gmodule-2.0)
+    - pkgconfig(gobject-2.0)
+    - pkgconfig(gtk+-3.0)
+    - pkgconfig(pygobject-3.0)
+    - pkgconfig(python3)
+    - pkgconfig(python3-embed)
+setup       : |
+    %meson
+build       : |
+    %meson_build
+install     : |
+    %meson_install

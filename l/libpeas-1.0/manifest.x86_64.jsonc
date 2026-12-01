@@ -1,0 +1,128 @@
+/** Human readable report. This is not consumed by boulder */
+{
+	"manifest-version": "0.2",
+	"packages": {
+		"libpeas-1": {
+			"build-depends": [
+				"binary(xmllint)",
+				"pkgconfig(gi-docgen)",
+				"pkgconfig(gio-2.0)",
+				"pkgconfig(girepository-2.0)",
+				"pkgconfig(glib-2.0)",
+				"pkgconfig(gmodule-2.0)",
+				"pkgconfig(gobject-2.0)",
+				"pkgconfig(gobject-introspection-1.0)",
+				"pkgconfig(gtk+-3.0)",
+				"pkgconfig(lua)",
+				"pkgconfig(luajit)",
+				"pkgconfig(pygobject-3.0)",
+				"pkgconfig(python3)",
+				"pkgconfig(python3-embed)"
+			],
+			"depends": [
+				"interpreter(/usr/lib/ld-linux-x86-64.so.2(x86_64))",
+				"soname(libc.so.6(x86_64))",
+				"soname(libgio-2.0.so.0(x86_64))",
+				"soname(libgirepository-2.0.so.0(x86_64))",
+				"soname(libglib-2.0.so.0(x86_64))",
+				"soname(libgmodule-2.0.so.0(x86_64))",
+				"soname(libgobject-2.0.so.0(x86_64))",
+				"soname(libgtk-3.so.0(x86_64))"
+			],
+			"files": [
+				"/usr/bin/peas-demo",
+				"/usr/lib/girepository-1.0/Peas-1.0.typelib",
+				"/usr/lib/girepository-1.0/PeasGtk-1.0.typelib",
+				"/usr/lib/libpeas-1.0.so.1",
+				"/usr/lib/libpeas-1.0.so.1.3800.1",
+				"/usr/lib/libpeas-gtk-1.0.so.1",
+				"/usr/lib/libpeas-gtk-1.0.so.1.3800.1",
+				"/usr/lib/peas-demo/plugins/helloworld/helloworld.plugin",
+				"/usr/lib/peas-demo/plugins/helloworld/libhelloworld.so",
+				"/usr/lib/peas-demo/plugins/pythonhello/pythonhello.plugin",
+				"/usr/lib/peas-demo/plugins/pythonhello/pythonhello.py",
+				"/usr/lib/peas-demo/plugins/secondtime/libsecondtime.so",
+				"/usr/lib/peas-demo/plugins/secondtime/secondtime.plugin",
+				"/usr/share/icons/hicolor/16x16/actions/libpeas-plugin.png",
+				"/usr/share/icons/hicolor/22x22/actions/libpeas-plugin.png",
+				"/usr/share/icons/hicolor/32x32/actions/libpeas-plugin.png",
+				"/usr/share/icons/hicolor/scalable/actions/libpeas-plugin.svg"
+			],
+			"name": "libpeas-1",
+			"provides": [
+				"binary(peas-demo)",
+				"soname(libpeas-1.0.so.1(x86_64))",
+				"soname(libpeas-gtk-1.0.so.1(x86_64))",
+				"soname(peas-demo/plugins/helloworld/libhelloworld.so(x86_64))",
+				"soname(peas-demo/plugins/secondtime/libsecondtime.so(x86_64))"
+			]
+		},
+		"libpeas-1-devel": {
+			"build-depends": [
+				"binary(xmllint)",
+				"pkgconfig(gi-docgen)",
+				"pkgconfig(gio-2.0)",
+				"pkgconfig(girepository-2.0)",
+				"pkgconfig(glib-2.0)",
+				"pkgconfig(gmodule-2.0)",
+				"pkgconfig(gobject-2.0)",
+				"pkgconfig(gobject-introspection-1.0)",
+				"pkgconfig(gtk+-3.0)",
+				"pkgconfig(lua)",
+				"pkgconfig(luajit)",
+				"pkgconfig(pygobject-3.0)",
+				"pkgconfig(python3)",
+				"pkgconfig(python3-embed)"
+			],
+			"depends": [
+				"libpeas-1",
+				"pkgconfig(gio-2.0)",
+				"pkgconfig(girepository-2.0)",
+				"pkgconfig(glib-2.0)",
+				"pkgconfig(gmodule-2.0)",
+				"pkgconfig(gobject-2.0)",
+				"pkgconfig(gtk+-3.0)",
+				"soname(libc.so.6(x86_64))",
+				"soname(libgio-2.0.so.0(x86_64))",
+				"soname(libglib-2.0.so.0(x86_64))",
+				"soname(libgobject-2.0.so.0(x86_64))",
+				"soname(libpeas-1.0.so.1(x86_64))",
+				"soname(libpython3.14.so.1.0(x86_64))"
+			],
+			"files": [
+				"/usr/include/libpeas-1.0/libpeas-gtk/peas-gtk-autocleanups.h",
+				"/usr/include/libpeas-1.0/libpeas-gtk/peas-gtk-configurable.h",
+				"/usr/include/libpeas-1.0/libpeas-gtk/peas-gtk-plugin-manager-view.h",
+				"/usr/include/libpeas-1.0/libpeas-gtk/peas-gtk-plugin-manager.h",
+				"/usr/include/libpeas-1.0/libpeas-gtk/peas-gtk.h",
+				"/usr/include/libpeas-1.0/libpeas/peas-activatable.h",
+				"/usr/include/libpeas-1.0/libpeas/peas-autocleanups.h",
+				"/usr/include/libpeas-1.0/libpeas/peas-engine.h",
+				"/usr/include/libpeas-1.0/libpeas/peas-extension-base.h",
+				"/usr/include/libpeas-1.0/libpeas/peas-extension-set.h",
+				"/usr/include/libpeas-1.0/libpeas/peas-extension.h",
+				"/usr/include/libpeas-1.0/libpeas/peas-object-module.h",
+				"/usr/include/libpeas-1.0/libpeas/peas-plugin-info.h",
+				"/usr/include/libpeas-1.0/libpeas/peas-version-macros.h",
+				"/usr/include/libpeas-1.0/libpeas/peas-version.h",
+				"/usr/include/libpeas-1.0/libpeas/peas.h",
+				"/usr/lib/libpeas-1.0.so",
+				"/usr/lib/libpeas-1.0/loaders/libpython3loader.so",
+				"/usr/lib/libpeas-gtk-1.0.so",
+				"/usr/lib/pkgconfig/libpeas-1.0.pc",
+				"/usr/lib/pkgconfig/libpeas-gtk-1.0.pc",
+				"/usr/share/gir-1.0/Peas-1.0.gir",
+				"/usr/share/gir-1.0/PeasGtk-1.0.gir"
+			],
+			"name": "libpeas-1-devel",
+			"provides": [
+				"pkgconfig(libpeas-1.0)",
+				"pkgconfig(libpeas-gtk-1.0)",
+				"soname(libpeas-1.0/loaders/libpython3loader.so(x86_64))"
+			]
+		}
+	},
+	"source-name": "libpeas-1",
+	"source-release": "1",
+	"source-version": "1.38.1"
+}
