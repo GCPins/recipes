@@ -1,0 +1,46 @@
+# SPDX-FileCopyrightText: 2026 aerynOS Developers
+# SPDX-License-Identifier: MPL-2.0
+
+name        : xviewer
+version     : "3.4.20"
+release     : 1
+homepage    : https://github.com/linuxmint/xviewer
+upstreams   :
+    - https://github.com/linuxmint/xviewer/archive/refs/tags/3.4.20.tar.gz : 5d722caac7df20b30a7083830e5aa0b71a2c6e9c145d838f840155b2a5d87a42
+summary     : A generic Image viewer
+description : |
+    Simple image viewer that can deal with large images, and zoom and scroll with 
+    constant memory usage. Its goals are simplicity and standards compliance.
+license     : GPL-2.0-or-later
+networking  : true
+builddeps   :
+    - binary(gettext)
+    - binary(itstool)
+    - pkgconfig(cinnamon-desktop)
+    - pkgconfig(exempi-2.0)
+    - pkgconfig(gdk-pixbuf-2.0)
+    - pkgconfig(gio-unix-2.0)
+    - pkgconfig(girepository-2.0)
+    - pkgconfig(glib-2.0)
+    - pkgconfig(gobject-introspection-1.0)
+    - pkgconfig(gtk+-3.0)
+    - pkgconfig(gtk-doc)
+    - pkgconfig(lcms2)
+    - pkgconfig(libexif)
+    - pkgconfig(libjpeg)
+    - pkgconfig(libpeas-1.0)
+    - pkgconfig(librsvg-2.0)
+    - pkgconfig(x11)
+    - pkgconfig(xapp)
+    - pkgconfig(zlib)
+    - docbook
+    - docbook-xsl
+    - docbook5-xml
+environment : |
+    %export_docbook_catalogs
+setup       : |
+    %meson
+build       : |
+    %ninja
+install     : |
+    %ninja_install
