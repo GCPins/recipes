@@ -3,7 +3,7 @@
 
 releases:
   id: 1629
-  rss: ~
+  rss: https://gitlab.gnome.org/GNOME/libgxps/releases.atom
 security:
   cpe:
   - vendor: gnome
